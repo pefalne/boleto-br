@@ -1,0 +1,15 @@
+{
+  "name": "@pefalne/boleto-br",
+  "version": "1.0.0",
+  "description": "Valida e lê boleto brasileiro: linha digitável e código de barras (bancário e arrecadação), valor, vencimento com o fator novo de 2025, banco e segmento. Sem dependências.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": ["index.js", "index.d.ts"],
+  "scripts": { "test": "node --test" },
+  "keywords": ["boleto", "linha-digitavel", "codigo-de-barras", "febraban", "fator-de-vencimento", "arrecadacao", "brasil", "pt-br"],
+  "author": "pefalne",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/pefalne/boleto-br.git" },
+  "publishConfig": { "registry": "https://npm.pkg.github.com" },
+  "engines": { "node": ">=18" }
+}
